@@ -24,10 +24,7 @@ void vendor_load_properties()
     string prop_partitions[] = {"", "vendor.", "odm."};
     for (const string &prop : prop_partitions)
     {
-        property_override(string("ro.product.") + prop + string("brand"), "Infinix");
         property_override(string("ro.product.") + prop + string("name"), "X6851B-OP");
-        property_override(string("ro.product.") + prop + string("device"), "Infinix-X6851B");
-        property_override(string("ro.product.") + prop + string("model"), "Infinix X6851B");
         property_override(string("ro.product.") + prop + string("marketname"), "Infinix NOTE 40 Pro+ 5G");
         property_override(string("ro.product.system.") + prop + string("device"), "Infinix NOTE 40 Pro+ 5G");
     }
